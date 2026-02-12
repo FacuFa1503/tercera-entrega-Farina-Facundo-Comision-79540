@@ -1,0 +1,27 @@
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin card-shadow {
+  box-shadow: 0 4px 15px rgba($rosa-principal, 0.15);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+    &:hover {
+        transform: translateY(-5px);
+    }
+}
+
+@mixin mobile {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+@mixin sombra-suave {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+@mixin transicion {
+    transition: all 0.3s ease-in-out;
+}

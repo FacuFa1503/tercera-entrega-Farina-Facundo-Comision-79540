@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Kariso Estética</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+    <header class="py-3">
+        <div class="container brand-container text-center">
+            <h1 class="display-5 fw-bold text-pink">Kariso</h1>
+            <p class="text-muted small">Centro de estética</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-md sticky-top shadow-sm">
+        <div class="container">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link ms-4" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-5 section-title">Presupuestá tu Turno</h2>
+
+        <section class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 card shadow p-4 border-left-pink">
+                <form id="form-presupuesto">
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">1. Elegí los servicios:</label>
+                        
+                        <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Alisado" id="serv1" data-precio="5000">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv1">
+                                <span>💇‍♀️ Alisado</span> <span class="fw-bold">$5000</span>
+                            </label>
+                        </div>
+
+                        <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Manicuría" id="serv2" data-precio="1500">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv2">
+                                <span>💅 Manicuría Semi</span> <span class="fw-bold">$1500</span>
+                            </label>
+                        </div>
+
+                        <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Pedicuría" id="serv3" data-precio="2000">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv3">
+                                <span>🦶 Pedicuría Semi</span> <span class="fw-bold">$2000</span>
+                        </div>
+                        <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Reiki" id="serv4" data-precio="3000">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv4">
+                                <span>✨ Sesión de Reiki</span> <span class="fw-bold">$3000</span>
+                            </div>
+
+                            <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Radiofrecuencia" id="serv5" data-precio="3000">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv5">
+                                <span>🎚️ Radiofrecuencia facial</span> <span class="fw-bold">$10000</span>
+                            </label>
+                        </div>
+                        <div class="form-check custom-card-check">
+                            <input class="form-check-input check-servicio ms-0 me-3" type="checkbox" value="Tratamiento Facial" id="serv6" data-precio="6000">
+                            <label class="form-check-label d-flex justify-content-between w-100" for="serv6">
+                                <span>💆‍♀️ Tratamiento Facial</span> <span class="fw-bold">$6000</span>
+                            </label>
+                        </div>
+
+                        <div class="card p-4 mb-4 shadow-sm border-0">
+                        <h4 class="text-pink fw-bold mb-3"><i class="fas fa-spa me-2"></i>Personalizá tu Masaje</h4>
+                        <p class="small text-muted mb-4">Seleccioná las zonas que necesitás tratar:</p>
+                        
+                        <div class="row g-3">
+                            <div class="col-6 col-md-4">
+                                <div class="form-check custom-card-check">
+                                    <input class="form-check-input check-servicio" type="checkbox" value="Cuello" id="zona1" data-precio="1500">
+                                    <label class="form-check-label w-100" for="zona1">
+                                        <span class="d-block fw-bold">Cuello</span>
+                                        <span class="small text-muted">$1.500</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="form-check custom-card-check">
+                                    <input class="form-check-input check-servicio" type="checkbox" value="Espalda" id="zona2" data-precio="3000">
+                                    <label class="form-check-label w-100" for="zona2">
+                                        <span class="d-block fw-bold">Espalda</span>
+                                        <span class="small text-muted">$3.000</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="form-check custom-card-check">
+                                    <input class="form-check-input check-servicio" type="checkbox" value="Pies" id="zona3" data-precio="2000">
+                                    <label class="form-check-label w-100" for="zona3">
+                                        <span class="d-block fw-bold">Pies y Piernas</span>
+                                        <span class="small text-muted">$2.000</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="form-check custom-card-check">
+                                    <input class="form-check-input check-servicio" type="checkbox" value="Brazos" id="zona4" data-precio="1200">
+                                    <label class="form-check-label w-100" for="zona4">
+                                        <span class="d-block fw-bold">Brazos</span>
+                                        <span class="small text-muted">$1.200</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="fecha" class="form-label fw-bold">2. Elegí el día y horario:</label>
+                        <input type="datetime-local" id="fecha" class="form-control" required>
+                    </div>
+
+                    <div class="alert alert-secondary d-flex justify-content-between align-items-center mt-4 bg-light border-0 shadow-sm">
+                        <h4 class="mb-0 h5">Total estimado:</h4>
+                        <span class="h3 mb-0 text-pink fw-bold" id="total-presupuesto">$0</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-outline-body w-100 mt-3 py-3 fw-bold shadow">Confirmar Solicitud de Turno</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer pt-5 pb-3 mt-5">
+        <div class="container text-center">
+            <h3 class="h4 mb-4 text-pink">Kariso Estética</h3>
+            <p class="small mb-0">&copy; 2024 Kariso Estética - Todos los derechos reservados</p>
+        </div>
+         <a href="https://wa.me/5491122334455" class="wpp-flotante" target="_blank" title="Envianos un WhatsApp">
+    <span>📲</span>
+</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const checkboxes = document.querySelectorAll('.check-servicio');
+        const displayTotal = document.getElementById('total-presupuesto');
+
+        function calcularTotal() {
+            let total = 0;
+            checkboxes.forEach(checkbox => {
+                if (checkbox.checked) {
+                    total += parseInt(checkbox.getAttribute('data-precio'));
+                }
+            });
+            displayTotal.innerText = `$${total}`;
+        }
+
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', calcularTotal);
+        });
+    </script>
+</body>
+</html>
